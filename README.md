@@ -117,6 +117,7 @@ Pull requests are welcome if you spot a deal I missed.
 | TablePlus (database client) | Black Friday: 25% off w/ code BLACK_FRIDAY_2026 | 11/27 | [link](https://tableplus.com/) |
 | Context.dev (web search and scraping APIs) | Black Friday: 30% off any new purchase of a paid plan for one year, automatically applied; no code. Nov 27-Dec 1, 2026, ending Dec 2 at 00:00 EST (05:00 UTC) | 11/27 | [link](https://www.context.dev/pricing) |
 | 12happy (uptime monitoring & status pages) | Black Friday: 40% off the first year of Pro (yearly), $144 → $86.40, w/ code BF40, new yearly Pro subscriptions, ends 12/1 23:59 UTC. Free plan: 50 monitors, checked every 5 minutes | 11/28 | [link](https://www.12hpy.com/pricing#bf40) |
+| HOL Guard | 30% off with code PROTECT-YOUR-AGENT. HOL Guard is a firewall for any AI agent. It checks agent tool calls before they run. Free to start | 11/30 | [link](https://hol.org/guard) |
 
 ## Hosting & Domains
 
