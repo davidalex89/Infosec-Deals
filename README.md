@@ -106,7 +106,7 @@ Pull requests are welcome if you spot a deal I missed.
 
 | Website | Details | As-of | Link |
 |---------|---------|-------|------|
-| Scanify | Holiday: 50% off Lifetime Pro, $14.50 once instead of $29, w/ code HOLIDAY (sign in to claim), ends 1/1/2027 | 12/22 | [link](https://scanify.to/checkout?plan=lifetime&code=HOLIDAY) |
+| Scanify | Holiday: 50% off Lifetime Pro, $14.50 once instead of $29, w/ code HOLIDAY (no account needed), ends 1/1/2027 | 12/22 | [link](https://scanify.to/checkout?plan=lifetime&code=HOLIDAY) |
 | Parallels | Black Friday started: 50% off Parallels Desktop Standard and Pro | 11/20 | [link](https://www.parallels.com/products/desktop/buy/) |
 | Adobe.com | Save 57% for Cyber Monday: Creative Cloud Pro $29.99/mo instead of $69.99 for the first year, ends 12/6 | 11/29 | [link](https://www.adobe.com/products/special-offers.html) |
 | Coreldraw.com | Cyber Monday: 40% off the CorelDRAW Graphics Suite 365-day subscription plus free Grammarly Pro and 3 bonus items, 50% off the first year of CorelDRAW Go | 11/29 | [link](https://www.coreldraw.com/en/special-offers/) |
