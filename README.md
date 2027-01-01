@@ -38,6 +38,7 @@ Pull requests are welcome if you spot a deal I missed.
 | Centri (formerly Security Blue Team) | Black Friday: up to 40% off certifications (BTL2 and CSOM 40%, CDEA 20%, BTL1 and CPTA 10%), 11/27 to 12/4 | 11/27 | [link](https://www.centri.org/black-friday) |
 | Brilliant.org | Black Friday: 30% off annual Premium plans | 11/27 | [link](https://brilliant.org/subscribe/) |
 | The Cyber Instructor | Black Friday: 30% off everything w/ code BF30, including the TCI Pro subscription ($55/mo instead of $79) and 1:1 career sessions, through 11/30 | 11/27 | [link](https://learn.thecyberinstructor.com/) |
+| Cold Edge Trainings | New Year sale: 20% off Practical Android App Security Testing, $1,199 instead of $1,499 w/ code NEWYEAR27, through 1/11 (11:59 PM PT) | 1/1 | [link](https://www.coldedgetrainings.com/practical-android-app-security-testing) |
 | Agilestationery.com | TBD | 11/27 | TBD |
 | SecureNinja | TBD | 11/29 | TBD |
 
